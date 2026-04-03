@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LocalGov.API/LocalGov.API.csproj" />
+  <Project Path="LocalGov.Contracts/LocalGov.Contracts.csproj" />
+  <Project Path="LocalGov.Entities/LocalGov.Entities.csproj" />
+  <Project Path="LocalGov.Repository/LocalGov.Repository.csproj" />
+  <Project Path="LocalGov.Service/LocalGov.Service.csproj" />
+</Solution>
